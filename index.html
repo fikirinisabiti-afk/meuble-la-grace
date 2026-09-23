@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Meuble La Grâce | Vente de meubles</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+
+            <div class="logo">
+                <h1>Meuble <span>La Grâce</span></h1>
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#produits">Nos meubles</a></li>
+                <li><a href="#apropos">À propos</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <div class="panier" id="ouvrir-panier">
+             🛒<span id="nombre-panier">0</span>
+            </div>
+
+        </nav>
+    </header>
+
+
+    <!-- Section Accueil -->
+    <section id="accueil" class="hero">
+
+        <div class="hero-content">
+
+            <h2>Donnez du style à votre maison</h2>
+
+            <p>
+                Découvrez des meubles modernes, élégants et de qualité
+                pour transformer votre intérieur.
+            </p>
+
+            <a href="#produits" class="btn">
+                Découvrir nos meubles
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- Section À propos -->
+    <section id="apropos" class="apropos">
+
+        <div class="container">
+
+            <h2>Bienvenue chez Meuble La Grâce</h2>
+
+            <p>
+                Meuble La Grâce vous propose une sélection de meubles
+                modernes et confortables pour votre maison, votre bureau
+                et vos différents espaces.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- Section Produits -->
+    <section id="produits" class="produits">
+
+        <h2>Nos meubles populaires</h2>
+
+        <div class="produits-container">
+
+
+            <!-- Produit 1 -->
+            <div class="produit">
+
+                <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc"
+                     alt="Salon moderne">
+
+                <h3>Salon Moderne</h3>
+
+                <p class="prix">850 $</p>
+
+                <button class="btn-panier"
+                        data-nom="Salon Moderne"
+                        data-prix="850">
+                    Ajouter au panier
+                </button>
+
+            </div>
+
+
+            <!-- Produit 2 -->
+            <div class="produit">
+
+                <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85"
+                     alt="Lit moderne">
+
+                <h3>Lit Confort</h3>
+
+                <p class="prix">600 $</p>
+
+                <button class="btn-panier"
+                        data-nom="Lit Confort"
+                        data-prix="600">
+                    Ajouter au panier
+                </button>
+
+            </div>
+
+
+            <!-- Produit 3 -->
+            <div class="produit">
+
+                <img src="https://images.unsplash.com/photo-1618220179428-22790b461013"
+                     alt="Canapé moderne">
+
+                <h3>Canapé Élégance</h3>
+
+                <p class="prix">750 $</p>
+
+                <button class="btn-panier"
+                        data-nom="Canapé Élégance"
+                        data-prix="750">
+                    Ajouter au panier
+                </button>
+
+            </div>
+
+
+            <!-- Produit 4 -->
+            <div class="produit">
+
+                <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6"
+                     alt="Table moderne">
+
+                <h3>Table à manger</h3>
+
+                <p class="prix">450 $</p>
+
+                <button class="btn-panier"
+                        data-nom="Table à manger"
+                        data-prix="450">
+                    Ajouter au panier
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Section Avantages -->
+    <section class="avantages">
+
+        <h2>Pourquoi choisir Meuble La Grâce ?</h2>
+
+        <div class="avantages-container">
+
+            <div class="avantage">
+                <h3>🚚 Livraison</h3>
+                <p>Livraison rapide et sécurisée.</p>
+            </div>
+
+            <div class="avantage">
+                <h3>⭐ Qualité</h3>
+                <p>Des meubles sélectionnés avec soin.</p>
+            </div>
+
+            <div class="avantage">
+                <h3>💰 Meilleurs prix</h3>
+                <p>Des prix accessibles pour tous.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Contact -->
+    <section id="contact" class="contact">
+
+        <h2>Contactez-nous</h2>
+
+        <p>📍 Kinshasa, République Démocratique du Congo</p>
+
+        <p>📞 +243 XXX XXX XXX</p>
+
+        <p>📧 contact@meublelagrace.com</p>
+
+    </section>
+
+   <!-- ========================= -->
+<!-- PANIER -->
+<!-- ========================= -->
+
+    <div id="panier-modal" class="panier-modal">
+
+        <div class="panier-contenu">
+
+        <!-- En-tête du panier -->
+            <div class="panier-header">
+
+                <h2>🛒 Mon panier</h2>
+
+                <button id="fermer-panier" class="fermer-panier">
+                 ✕
+                </button>
+
+            </div>
+
+
+        <!-- Liste des produits -->
+            <div id="liste-panier" class="liste-panier">
+
+                <p class="panier-vide">
+                    Votre panier est vide.
+                </p>
+
+            </div>
+
+
+        <!-- Total -->
+            <div class="panier-footer">
+
+                <div class="total">
+
+                    <strong>Total :</strong>
+
+                    <span id="total-panier">
+                        0 $
+                    </span>
+
+                </div>
+
+
+            <!-- Commande WhatsApp -->
+                <button id="commander-whatsapp" class="btn-whatsapp">
+                    Commander sur WhatsApp
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+<!-- ========================= -->
+<!-- FOOTER -->
+<!-- ========================= -->
+
+    <!-- ========================= -->
+<!-- FOOTER -->
+<!-- ========================= -->
+
+    <footer>
+
+        <p>
+        © 2026 Meuble La Grâce - Tous droits réservés
+        </p>
+
+    </footer>
+
+
+<!-- JavaScript -->
+    <script src="script.js"></script>
+
+    </body>
+</html>
+
