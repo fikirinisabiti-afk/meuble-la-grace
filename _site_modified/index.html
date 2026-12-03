@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f5f0">
+  <meta name="description" content="MEUBLE LA GRÂCE — meubles, lits et matelas sélectionnés pour votre intérieur à Kinshasa. Découvrez notre collection et demandez votre devis.">
+  <title>MEUBLE LA GRÂCE — Le confort prend sa place</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/app.js" defer></script>
+    <script src="js/hero-carousel.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+  <div class="announcement">L'élégance de votre intérieur commence ici <span>•</span> Livraison à Kinshasa</div>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#accueil" aria-label="MEUBLE LA GRÂCE, accueil"><span class="brand-mark">MLG</span><span class="brand-name">MEUBLE <b>LA GRÂCE</b><small>LE CONFORT, AVEC ÉLÉGANCE</small></span></a>
+      <div class="header-actions">
+        <label class="search-box"><span aria-hidden="true">⌕</span><input id="searchInput" type="search" placeholder="Rechercher un meuble…" aria-label="Rechercher un produit"></label>
+        <button class="button button-dark header-order" id="cartOpen" aria-label="Ouvrir les commandes"><span aria-hidden="true">🛒</span> Commander <span class="cart-count" id="cartCount">0</span></button>
+        <a class="whatsapp-header" href="https://wa.me/243995702833" target="_blank" rel="noopener noreferrer" aria-label="Contacter MEUBLE LA GRÂCE sur WhatsApp au 0995702833"><span class="whatsapp-symbol">◉</span><span>WhatsApp<small>0995702833</small></span></a>
+      </div>
+    </div>
+    <div class="search-results" id="searchResults" hidden aria-live="polite"></div>
+  </header>
+  <main id="contenu">
+    <section class="search-page" id="searchPage" hidden aria-live="polite"></section>
+    <section class="hero" id="accueil">
+      <div class="hero-copy">
+        <div class="hero-brand-card">
+          <p class="hero-brand-card-name">MEUBLE LA GRÂCE</p>
+          <h1>Votre confort mérite un bon choix.</h1>
+          <p>Découvrez nos matelas orthopédiques et semi-orthopédiques, conçus pour vous offrir confort et qualité.</p>
+        </div>
+        <a class="button button-dark" href="#catalogue">Découvrir la collection <span>↗</span></a>
+        <div class="hero-note"><span class="note-line"></span> Sélection mobilier & literie · Kinshasa</div>
+      </div>
+      <div class="hero-visual">
+        <img id="heroProductImage" src="assets/images/matelas-kin-mousse-hero.jpeg" alt="Matelas KIN MOUSSE présenté dans une chambre élégante" fetchpriority="high">
+        <div class="hero-image-label" aria-live="polite"><span id="heroProductIndex">01 / COLLECTION</span><b id="heroProductName">Matelas orthopédique KIN MOUSSE</b><strong id="heroProductPrice">Dès 200 $</strong></div>
+        <div class="hero-carousel-controls"><button type="button" id="heroPrev" aria-label="Article précédent">‹</button><button type="button" id="heroNext" aria-label="Article suivant">›</button></div>
+      </div>
+      <div class="hero-index">MEUBLE LA GRÂCE <span>—</span> DEPUIS VOTRE INTÉRIEUR</div>
+    </section>
+
+    <section class="trust-strip" aria-label="Nos engagements">
+      <div><span class="trust-icon">⌁</span><p><b>Livraison gratuite partout à Kinshasa</b></p></div>
+      <div><span class="trust-icon">▣</span><p><b>Paiement à la livraison</b></p></div>
+      <div><span class="trust-icon">◇</span><p><b>Garantie et qualité MEUBLE LA GRÂCE</b></p></div>
+      <div><span class="trust-icon">♡</span><p><b>À votre écoute</b><small>Conseil et accompagnement</small></p></div>
+    </section>
+
+    <section class="catalogue section-wrap" id="catalogue">
+      <div class="catalogue-toolbar">
+        <div class="filter-list" role="group" aria-label="Filtrer par catégorie">
+          <button class="filter-button active" data-filter="all">Tout voir</button>
+          <button class="filter-button" data-filter="orthopedic">KIN MOUSSE</button>
+          <button class="filter-button" data-filter="spring">En ressort</button>
+          <button class="filter-button" data-filter="semi">Complast semi-orthopédiques</button>
+          <button class="filter-button" data-filter="beds">Lits métal & bois</button>
+          <button class="filter-button" data-filter="sofas">Salons</button>
+          <button class="filter-button" data-filter="buffet">Tables buffet 1,8 m</button>
+          <button class="filter-button" data-filter="dining">Tables & chaises</button>
+          <button class="filter-button" data-filter="storage">Rangements</button>
+        </div>
+        <label class="sort-control">Trier par <select id="sortSelect"><option value="featured">Notre sélection</option><option value="name">Nom</option><option value="price-asc">Prix croissant</option><option value="price-desc">Prix décroissant</option></select></label>
+      </div>
+      <div class="product-grid" id="productGrid" aria-live="polite"></div>
+      <div class="empty-state" id="emptyState" hidden><span>⌕</span><h3>Aucun article trouvé</h3><p>Essayez un autre mot-clé ou une autre catégorie.</p><button class="text-button" id="resetFilters">Réinitialiser les filtres</button></div>
+    </section>
+
+    <section class="editorial-banner">
+      <div class="editorial-image"><img src="assets/images/lit-coffre-rangement.jpeg" alt="Lit avec espace de rangement intégré" loading="lazy"></div>
+      <div class="editorial-copy"><p class="eyebrow">L'ART DE BIEN ORGANISER</p><h2>Chaque espace<br>mérite <em>le meilleur.</em></h2><p>Des solutions pratiques et élégantes pour faire de votre maison un lieu qui vous ressemble.</p><a href="#catalogue" class="text-link">Explorer nos meubles <span>↗</span></a></div>
+    </section>
+
+    <section class="contact-band" id="contact"><p class="eyebrow">UN PROJET EN TÊTE ?</p><h2>Le bon meuble change<br><em>toute une pièce.</em></h2><p>Vous avez une question sur une dimension, une finition ou la disponibilité ? Préparez votre demande depuis le panier.</p><a href="#catalogue" class="button button-light">Trouver votre meuble <span>↗</span></a></section>
+  </main>
+  <footer class="site-footer"><a class="brand footer-brand" href="#accueil"><span class="brand-mark">MLG</span><span class="brand-name">MEUBLE <b>LA GRÂCE</b><small>LE CONFORT, AVEC ÉLÉGANCE</small></span></a><p>Des intérieurs pensés pour vous.</p><div class="footer-social" aria-label="Réseaux sociaux"><a class="social-icon facebook-icon" href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="MEUBLE LA GRÂCE sur Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-8h2.7l.4-3.1h-3.1v-2c0-.9.3-1.5 1.6-1.5h1.7V3.6c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.1H7.3V13h2.8v8z"/></svg></a><a class="social-icon instagram-icon" href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="MEUBLE LA GRÂCE sur Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.2" y="3.2" width="17.6" height="17.6" rx="5"/><circle cx="12" cy="12" r="4.1"/><circle class="instagram-dot" cx="17.7" cy="6.6" r="1.1"/></svg></a></div><small>© <span id="year"></span> MEUBLE LA GRÂCE. Tous droits réservés.</small></footer>
+
+  <div class="overlay" id="overlay" hidden></div>
+  <aside class="drawer" id="cartDrawer" role="dialog" aria-modal="true" aria-labelledby="cartTitle" aria-hidden="true">
+    <div class="drawer-header"><div><p class="eyebrow">VOTRE SÉLECTION</p><h2 id="cartTitle">🛒 Mes commandes <span id="cartTitleCount">(0)</span></h2></div><button class="close-button" data-close aria-label="Fermer les commandes">×</button></div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-footer"><div class="subtotal-row"><span>Sous-total connu</span><b id="cartSubtotal">0 $</b></div><p class="cart-disclaimer" id="cartDisclaimer">Les prix et disponibilités sont confirmés par notre équipe avant validation.</p><button class="button button-dark full-width" id="checkoutButton">Commander <span>↗</span></button><p class="secure-note">Aucun paiement n'est effectué sur cette démonstration.</p></div>
+  </aside>
+
+  <section class="modal" id="productModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true" hidden>
+    <button class="close-button modal-close" data-close aria-label="Fermer les détails">×</button>
+    <div id="modalContent"></div>
+  </section>
+  <section class="modal order-modal" id="orderModal" role="dialog" aria-modal="true" aria-labelledby="orderTitle" aria-hidden="true" hidden>
+    <button class="close-button modal-close" data-close aria-label="Fermer le formulaire">×</button>
+    <p class="eyebrow">DERNIÈRE ÉTAPE</p><h2 id="orderTitle">Préparons votre <em>demande.</em></h2>
+    <p class="form-intro">Laissez vos coordonnées. Votre récapitulatif sera préparé pour être envoyé à MEUBLE LA GRÂCE.</p>
+    <form id="orderForm">
+      <label>Votre nom<input name="name" autocomplete="name" required maxlength="80" placeholder="Nom complet"></label>
+      <label>Votre téléphone<input name="phone" type="tel" autocomplete="tel" required maxlength="25" placeholder="Ex. : +243…"></label>
+      <label>Commune / quartier<input name="area" maxlength="100" placeholder="Ex. : Ngaliema, Gombe…"></label>
+      <label>Précisions (facultatif)<textarea name="note" rows="3" maxlength="500" placeholder="Dimension souhaitée, couleur, disponibilité…"></textarea></label>
+      <button class="button button-dark full-width" type="submit">Commander <span>↗</span></button>
+    </form>
+    <p class="secure-note">Vos informations restent dans votre navigateur jusqu'à la préparation du message.</p>
+  </section>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

@@ -1,0 +1,65 @@
+.product-page{background:#f7f5f0;color:#25251f}.product-page-header{position:sticky;top:0;z-index:10;background:#f7f5f0ee;backdrop-filter:blur(12px);border-bottom:1px solid #e3ded4;padding:16px clamp(18px,6vw,90px);display:flex;align-items:center;justify-content:space-between;gap:18px}.product-page-header .brand{display:flex;align-items:center;gap:12px;color:inherit;text-decoration:none}.product-page-header .brand-mark{border:1px solid #b9ad98;border-radius:50%;width:44px;height:44px;display:grid;place-items:center;font-family:Georgia}.product-page-header .brand-name{font-size:12px;letter-spacing:.12em}.product-page-header small{display:block;font-size:8px;letter-spacing:.18em;color:#8b8375;margin-top:4px}.product-page-main{max-width:1240px;margin:auto;padding:24px clamp(16px,4vw,48px) 70px}.breadcrumbs{font-size:13px;color:#817969;margin:4px 0 24px}.breadcrumbs a{color:inherit}.product-page-content{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(320px,.9fr);gap:clamp(28px,5vw,70px);align-items:start;background:#fffdfa;border:1px solid #e9e3d9;padding:clamp(18px,3vw,38px);border-radius:4px}.product-gallery-main{width:100%;aspect-ratio:1.15;object-fit:contain;background:#f0ede7;cursor:zoom-in;border-radius:3px}.product-gallery-thumbs{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:12px}.product-gallery-thumbs button{border:1px solid #e2dacc;background:#fff;padding:6px;cursor:pointer;border-radius:4px}.product-gallery-thumbs img{width:100%;height:110px;object-fit:cover}.product-info-page .eyebrow{color:#98866a;letter-spacing:.18em;font-size:11px;font-weight:700}.product-info-page h1,.related-heading h2{font:600 clamp(30px,4vw,48px)/1.12 'Playfair Display',serif;margin:12px 0}.product-page-price{font-size:22px;font-weight:700;margin:18px 0}.product-page-description{color:#706b62;line-height:1.8}.product-page-specs{border-top:1px solid #e5dfd5;border-bottom:1px solid #e5dfd5;margin:24px 0;padding:12px 0}.product-page-specs p{display:flex;justify-content:space-between;gap:18px;font-size:13px}.product-page-specs span{color:#847c70}.product-page-specs b{text-align:right}.product-choice-title{font-weight:700;margin:20px 0 10px}.dimension-grid,.thickness-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.choice-button{padding:13px 10px;border:1px solid #d9d1c4;background:white;border-radius:4px;cursor:pointer;font:600 14px 'DM Sans'}.choice-button.active{border:2px solid #25251f;background:#f3f0e9}.thickness-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.thickness-button{padding:7px 5px}.thickness-button img{width:100%;height:82px;object-fit:cover;display:block;margin-bottom:7px}.thickness-button small{display:block;color:#766d60;font-size:11px;margin-top:4px}.thickness-button:disabled{opacity:.4;cursor:not-allowed}.selected-price{font-size:18px;font-weight:700;margin:14px 0}.product-page-actions{display:grid;gap:10px;margin-top:20px}.product-page-actions a,.product-page-actions button{width:100%;justify-content:center;text-align:center}.related-section{margin-top:64px}.related-heading{margin-bottom:24px}.related-heading h2{font-size:34px}.related-heading>p:last-child{color:#777064}.related-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}.related-card{background:#fffdfa;border:1px solid #e8e1d6;text-decoration:none;color:inherit;display:block;padding:10px}.related-card img{width:100%;aspect-ratio:1.15;object-fit:cover;background:#f0ede7}.related-card h3{font:600 18px 'Playfair Display';margin:12px 4px 6px}.related-card p{font-size:13px;color:#776f64;margin:0 4px 10px}.related-card strong{display:block;margin:0 4px 8px}.product-page-footer{border-top:1px solid #e3ded4;padding:24px clamp(18px,6vw,90px);display:flex;justify-content:space-between;color:#766f64;font-size:13px}.image-zoom{position:fixed;inset:0;background:#161512ed;z-index:30;display:grid;place-items:center;padding:35px}.image-zoom[hidden]{display:none}.image-zoom img{max-width:92vw;max-height:88vh;object-fit:contain}.image-zoom button{position:absolute;right:24px;top:16px;background:white;border:0;border-radius:50%;width:42px;height:42px;font-size:28px;cursor:pointer}@media(max-width:760px){.product-page-header{padding:12px 14px}.product-page-header .button{font-size:12px;padding:10px}.product-page-main{padding:16px 12px 45px}.product-page-content{grid-template-columns:1fr;gap:22px;padding:14px}.product-gallery-main{aspect-ratio:1}.product-gallery-thumbs img{height:85px}.product-info-page h1{font-size:32px}.related-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.related-card h3{font-size:16px}.related-heading h2{font-size:28px}.product-page-footer{gap:12px;flex-wrap:wrap}.thickness-button img{height:68px}}
+
+/* Choix clairs des lits avec ou sans matelas */
+.bed-options-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.bed-option{display:flex;flex-direction:column;align-items:flex-start;gap:9px;text-align:left;min-height:86px}.bed-option strong{font-size:19px;color:#25251f}.bed-option.active{border:2px solid #25251f;background:#f3f0e9}@media(max-width:480px){.bed-options-grid{grid-template-columns:1fr}.bed-option{min-height:70px}}
+
+/* Informations de dimension visibles dans chaque option de lit */
+.bed-option-dimension{display:block;margin:8px 0 4px;color:#756f64;font-size:.88rem;font-weight:500;}
+.bed-option strong{display:block;margin-top:4px;}
+
+/* Présentation spéciale Complast : mise en page conforme à la maquette fournie */
+.complast-product-view .breadcrumbs{display:none}
+.complast-product-view .product-page-main{max-width:1480px;padding-top:28px}
+.complast-product-view .product-page-content{grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:clamp(28px,3vw,48px);padding:0;background:transparent;border:0;align-items:start}
+.complast-gallery .product-gallery-main{aspect-ratio:1.26;object-fit:cover;background:#eee8df;border-radius:10px}
+.complast-gallery .product-gallery-thumbs{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:18px}
+.complast-gallery .product-gallery-thumbs button{padding:5px;border-radius:9px;border:1px solid #e1d8cc}
+.complast-gallery .product-gallery-thumbs button:first-child{border:2px solid #91601c}
+.complast-gallery .product-gallery-thumbs img{height:clamp(100px,13vw,190px);object-fit:cover;border-radius:5px}
+.complast-info{padding:8px 0 0}
+.complast-pill{display:inline-block;background:#f9dddd;color:#7d1717;border-radius:9px;padding:7px 17px;margin:0 0 8px;font-weight:700;font-size:15px}
+.complast-info h1{font:700 clamp(34px,3.1vw,48px)/1.05 'Playfair Display',serif;margin:0 0 2px;color:#111}
+.complast-subtitle{font:700 clamp(26px,2.5vw,36px)/1.15 'Playfair Display',serif;color:#d71919;margin:0 0 8px}
+.complast-start-price{display:inline-block;background:#f2eadb;border-radius:9px;padding:3px 10px;margin:0 0 10px!important;font-size:28px!important;color:#111}
+.complast-info .product-page-description{font-size:16px;line-height:1.55;color:#25251f;margin:3px 0 16px}
+.complast-benefits{display:flex;flex-wrap:wrap;gap:12px 18px;padding:6px 0 18px;border-bottom:1px solid #eee8df;margin-bottom:20px;font-size:14px;font-weight:600;color:#171717}
+.complast-benefits span{white-space:nowrap}
+.complast-info .product-choice-title{font-size:18px;margin:16px 0 9px;color:#111}
+.complast-info .dimension-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.complast-info .choice-button{font-size:15px;padding:13px 5px;border-radius:8px}
+.complast-info .choice-button.active{border:2px solid #95621c;background:#f8f1e5}
+.complast-thickness-grid{gap:10px;align-items:stretch}
+.complast-thickness-card{padding:7px 7px 10px;border-radius:9px;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;min-width:0}
+.complast-thickness-card img{height:clamp(78px,8vw,120px);object-fit:cover;border-radius:5px;margin:0 0 8px}
+.complast-thickness-card b{font-size:19px;color:#111}
+.complast-thickness-card small{font-size:16px;font-weight:700;color:#9e1717;margin-top:3px}
+.complast-thickness-card:disabled{opacity:.35}
+.complast-selected-price{font-size:25px;margin:14px 0 16px;color:#111}
+.complast-actions a:first-child{background:#087b35;color:white;border:0;border-radius:10px;padding:17px 20px;font-size:18px;font-weight:700}
+.complast-actions a:first-child:hover{background:#06672d}
+.complast-actions .button-light{background:#f3f0e9;color:#25251f}
+@media(max-width:900px){.complast-product-view .product-page-content{grid-template-columns:1fr;gap:24px}.complast-info{padding:0 4px}.complast-gallery .product-gallery-main{aspect-ratio:1.15}.complast-gallery .product-gallery-thumbs img{height:clamp(85px,22vw,150px)}}
+@media(max-width:520px){.complast-product-view .product-page-main{padding:16px 12px 42px}.complast-info h1{font-size:34px}.complast-subtitle{font-size:27px}.complast-benefits{gap:10px 12px;font-size:12px}.complast-info .dimension-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.complast-thickness-card img{height:75px}.complast-thickness-card b{font-size:16px}.complast-thickness-card small{font-size:14px}.complast-actions a:first-child{font-size:16px}}
+
+/* Formulaire de coordonnées avant commande WhatsApp */
+.customer-order-modal{position:fixed;inset:0;z-index:1000;background:rgba(25,23,19,.62);display:grid;place-items:center;padding:18px;overflow:auto}
+.customer-order-modal[hidden]{display:none}
+.customer-order-panel{position:relative;width:min(680px,100%);max-height:94vh;overflow:auto;background:#fffdfa;border-radius:14px;padding:30px;box-shadow:0 24px 80px #0004}
+.customer-order-close{position:absolute;right:16px;top:12px;border:0;background:#f1ede6;border-radius:50%;width:38px;height:38px;font-size:25px;cursor:pointer}
+.customer-order-panel h2{font:700 30px/1.15 'Playfair Display',Georgia,serif;margin:8px 42px 8px 0;color:#25251f}
+.customer-order-intro{color:#756f64;margin:0 0 20px;line-height:1.5}
+.customer-order-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.customer-order-grid label{display:flex;flex-direction:column;gap:7px;font-weight:700;font-size:13px;color:#39362f}
+.customer-order-grid label.wide{grid-column:1/-1}
+.customer-order-grid input{width:100%;min-width:0;border:1px solid #d9d1c4;border-radius:7px;padding:13px 12px;background:white;font:400 15px 'DM Sans',Arial;outline:none}
+.customer-order-grid input:focus{border-color:#95621c;box-shadow:0 0 0 3px #95621c20}
+.customer-order-product{margin:18px 0;padding:12px 14px;background:#f3f0e9;border-radius:7px;font-weight:700;font-size:14px;line-height:1.5}
+.customer-order-submit{width:100%;border:0;border-radius:8px;padding:16px;background:#087b35;color:white;font-size:16px;font-weight:700;cursor:pointer}
+.customer-order-submit:hover{background:#06672d}
+.customer-order-privacy{text-align:center;color:#81796d;font-size:12px;line-height:1.5;margin:12px 0 0}
+.order-modal-open{overflow:hidden}
+@media(max-width:520px){.customer-order-panel{padding:24px 18px}.customer-order-panel h2{font-size:25px}.customer-order-grid{grid-template-columns:1fr;gap:12px}.customer-order-grid label.wide{grid-column:auto}.customer-order-modal{padding:10px}}
+
+/* Bouton de commande WhatsApp vert sur toutes les fiches produit. */
+.product-page-actions #orderWhatsApp{background:#087b35!important;color:#fff!important;border:0!important;border-radius:10px;font-weight:700}
+.product-page-actions #orderWhatsApp:hover{background:#06672d!important}

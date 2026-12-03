@@ -1,0 +1,781 @@
+[
+  {
+    "id": "kin-orthopedique",
+    "name": "Matelas orthopédique KIN MOUSSE",
+    "category": "orthopedic",
+    "categoryLabel": "Matelas orthopédique",
+    "image": "assets/images/matelas-kin-mousse-principal.jpeg",
+    "price": 200,
+    "description": "Matelas KIN MOUSSE au tissu floral gris et beige, avec bandes bleues portant le logo KIN MOUSSE. Choisissez la dimension et l’épaisseur souhaitées.",
+    "material": "Mousse",
+    "finish": "Tissu floral gris et beige",
+    "dimensions": "190 × 90 à 190 × 180 cm",
+    "badge": "KIN MOUSSE",
+    "featured": 1,
+    "options": [
+      "190 × 90 cm — 20 cm — 200 $",
+      "190 × 90 cm — 22 cm — 220 $",
+      "190 × 140 cm — 20 cm — 280 $",
+      "190 × 140 cm — 22 cm — 290 $",
+      "190 × 140 cm — 25 cm — 320 $",
+      "190 × 160 cm — 20 cm — 340 $",
+      "190 × 160 cm — 22 cm — 360 $",
+      "190 × 160 cm — 25 cm — 380 $",
+      "190 × 180 cm — 20 cm — 360 $",
+      "190 × 180 cm — 22 cm — 380 $",
+      "190 × 180 cm — 25 cm — 400 $"
+    ]
+  },
+  {
+    "id": "kin-ressort",
+    "name": "Matelas orthopédique en ressort",
+    "category": "spring",
+    "categoryLabel": "Matelas orthopédique en ressort",
+    "image": "assets/images/matelas-orthopedique-ressort.jpeg",
+    "price": 370,
+    "description": "Matelas orthopédique en ressort. Les deux dimensions et épaisseurs tarifées sont présentées dans les options.",
+    "material": "Ressorts",
+    "finish": "Finition matelassée bleue",
+    "dimensions": "190 × 140 ou 190 × 180 cm",
+    "badge": "En ressort",
+    "featured": 2,
+    "options": [
+      "190 × 140 cm — 25 cm — 370 $",
+      "190 × 180 cm — 25 cm — 450 $"
+    ]
+  },
+  {
+    "id": "complast-semi",
+    "name": "Matelas Complast semi-orthopédique",
+    "category": "semi",
+    "categoryLabel": "Complast semi-orthopédique",
+    "image": "assets/images/complast-20cm.jpg",
+    "price": 130,
+    "description": "Matelas Complast semi-orthopédique. Sélectionnez la taille et l’épaisseur disponibles.",
+    "material": "Mousse",
+    "finish": "Housse Complast",
+    "dimensions": "190 × 90 à 190 × 180 cm",
+    "badge": "Complast",
+    "featured": 3,
+    "options": [
+      "190 × 90 cm — 20 cm — 130 $",
+      "190 × 90 cm — 22 cm — 150 $",
+      "190 × 140 cm — 20 cm — 160 $",
+      "190 × 140 cm — 22 cm — 180 $",
+      "190 × 140 cm — 25 cm — 200 $",
+      "190 × 160 cm — 20 cm — 200 $",
+      "190 × 160 cm — 22 cm — 220 $",
+      "190 × 180 cm — 20 cm — 180 $",
+      "190 × 180 cm — 22 cm — 200 $",
+      "190 × 180 cm — 25 cm — 220 $"
+    ]
+  },
+  {
+    "id": "lit-metal-01",
+    "name": "Lit métallique classique",
+    "category": "beds",
+    "categoryLabel": "Lits métalliques",
+    "image": "assets/images/lit-metalique-photo-reelle.jpeg",
+    "price": 160,
+    "description": "Lit métallique classique. Choisissez la dimension et indiquez si vous souhaitez le lit seul ou avec matelas.",
+    "material": "Métal",
+    "finish": "Noir et finition bois",
+    "dimensions": "190 × 90 à 190 × 180 cm",
+    "badge": "Lit métallique",
+    "featured": 4,
+    "options": [
+      "190 × 90 cm — lit seul : 160 $",
+      "190 × 90 cm — avec matelas : 250 $",
+      "190 × 140 cm — lit seul : 190 $",
+      "190 × 140 cm — avec matelas : 335 $",
+      "190 × 160 cm — lit seul : 200 $",
+      "190 × 160 cm — avec matelas : 360 $",
+      "190 × 180 cm — lit seul : 220 $",
+      "190 × 180 cm — avec matelas : 400 $"
+    ]
+  },
+  {
+    "id": "lit-superpose-01",
+    "name": "Lit superposé classique",
+    "category": "beds",
+    "categoryLabel": "Lits superposés",
+    "image": "assets/images/lit-superpose-classique-client.jpeg",
+    "price": 250,
+    "description": "Lit superposé classique de dimension 190 × 90 cm. Choisissez le lit seul ou avec matelas.",
+    "material": "Métal",
+    "finish": "Noir",
+    "dimensions": "190 × 90 cm",
+    "badge": "Gain de place",
+    "featured": 5,
+    "options": [
+      "190 × 90 cm — sans matelas : 250 $",
+      "190 × 90 cm — avec matelas : 380 $"
+    ]
+  },
+  {
+    "id": "lit-superpose-02",
+    "name": "Lit superposé design",
+    "category": "beds",
+    "categoryLabel": "Lits superposés",
+    "image": "assets/images/lit-superpose-design-client.jpeg",
+    "price": 290,
+    "description": "Lit superposé design de dimension 190 × 140 cm. Choisissez le lit seul ou avec matelas.",
+    "material": "Métal",
+    "finish": "Noir",
+    "dimensions": "190 × 140 cm",
+    "badge": "Design",
+    "featured": 6,
+    "options": [
+      "190 × 140 cm — sans matelas : 290 $",
+      "190 × 140 cm — avec matelas : 400 $"
+    ]
+  },
+  {
+    "id": "salon-01",
+    "name": "Salon 1 — Ensemble complet",
+    "category": "sofas",
+    "categoryLabel": "Salons",
+    "image": "assets/images/salon-01.jpeg",
+    "price": 1350,
+    "description": "Ensemble salon présenté sur la photo. Prix communiqué pour le salon complet.",
+    "material": "Revêtement et structure à confirmer",
+    "finish": "Noir",
+    "dimensions": "Ensemble complet",
+    "badge": "Salon complet",
+    "featured": 7,
+    "options": [
+      "Ensemble salon complet — 1 350 $"
+    ]
+  },
+  {
+    "id": "salon-02",
+    "name": "Salon 2 — Ensemble complet",
+    "category": "sofas",
+    "categoryLabel": "Salons",
+    "image": "assets/images/salon-02.jpeg",
+    "price": 1350,
+    "description": "Ensemble salon présenté sur la photo. Prix communiqué pour le salon complet.",
+    "material": "Revêtement et structure à confirmer",
+    "finish": "Brun foncé",
+    "dimensions": "Ensemble complet",
+    "badge": "Salon complet",
+    "featured": 8,
+    "options": [
+      "Ensemble salon complet — 1 350 $"
+    ]
+  },
+  {
+    "id": "salon-03",
+    "name": "Salon 3 — Ensemble complet",
+    "category": "sofas",
+    "categoryLabel": "Salons",
+    "image": "assets/images/salon-03.jpeg",
+    "price": 1350,
+    "description": "Ensemble salon présenté sur la photo. Prix communiqué pour le salon complet.",
+    "material": "Revêtement et structure à confirmer",
+    "finish": "Gris clair",
+    "dimensions": "Ensemble complet",
+    "badge": "Salon complet",
+    "featured": 9,
+    "options": [
+      "Ensemble salon complet — 1 350 $"
+    ]
+  },
+  {
+    "id": "salon-04",
+    "name": "Salon 4 — Ensemble complet",
+    "category": "sofas",
+    "categoryLabel": "Salons",
+    "image": "assets/images/salon-04.jpeg",
+    "price": 1350,
+    "description": "Ensemble salon présenté sur la photo. Prix communiqué pour le salon complet.",
+    "material": "Revêtement et structure à confirmer",
+    "finish": "Gris",
+    "dimensions": "Ensemble complet",
+    "badge": "Salon complet",
+    "featured": 10,
+    "options": [
+      "Ensemble salon complet — 1 350 $"
+    ]
+  },
+  {
+    "id": "buffet-18m-01",
+    "name": "Table buffet 1,8 m — Beige et doré",
+    "category": "buffet",
+    "categoryLabel": "Tables buffet 1,8 m",
+    "image": "assets/images/table-buffet-18m-beige.jpeg",
+    "price": 850,
+    "description": "Table buffet de 1,8 m avec miroir assorti. Modèle beige et doré présenté sur la photo.",
+    "material": "À confirmer",
+    "finish": "Beige et doré",
+    "dimensions": "Longueur 1,8 m",
+    "badge": "Buffet 1,8 m",
+    "featured": 11,
+    "options": [
+      "Table buffet 1,8 m — 850 $"
+    ]
+  },
+  {
+    "id": "buffet-18m-02",
+    "name": "Table buffet 1,8 m — Noire",
+    "category": "buffet",
+    "categoryLabel": "Tables buffet 1,8 m",
+    "image": "assets/images/table-buffet-18m-noire.jpeg",
+    "price": 850,
+    "description": "Table buffet de 1,8 m avec miroir assorti. Modèle noir présenté sur la photo.",
+    "material": "À confirmer",
+    "finish": "Noir",
+    "dimensions": "Longueur 1,8 m",
+    "badge": "Buffet 1,8 m",
+    "featured": 12,
+    "options": [
+      "Table buffet 1,8 m — 850 $"
+    ]
+  },
+  {
+    "id": "salon-complet-bois-2550",
+    "name": "Salon complet — Modèle bois",
+    "category": "buffet",
+    "categoryLabel": "Salons complets",
+    "image": "assets/images/salon-amenage-bois.jpeg",
+    "price": 2550,
+    "description": "Salon complet présenté sur la photo : meuble TV, meuble de rangement, table basse et éléments assortis.",
+    "material": "Ensemble complet",
+    "finish": "Bois",
+    "dimensions": "Ensemble complet",
+    "badge": "Salon complet",
+    "featured": 13,
+    "options": [
+      "Salon complet modèle bois — 2 550 $"
+    ]
+  },
+  {
+    "id": "salon-complet-noir-2550",
+    "name": "Salon complet — Modèle noir",
+    "category": "buffet",
+    "categoryLabel": "Salons complets",
+    "image": "assets/images/salon-amenage-noir.jpeg",
+    "price": 2550,
+    "description": "Salon complet présenté sur la photo : meuble TV, meuble de rangement, table basse et éléments assortis.",
+    "material": "Ensemble complet",
+    "finish": "Noir",
+    "dimensions": "Ensemble complet",
+    "badge": "Salon complet",
+    "featured": 14,
+    "options": [
+      "Salon complet modèle noir — 2 550 $"
+    ]
+  },
+  {
+    "id": "four-electrique-marron",
+    "name": "Four électrique — Marron",
+    "category": "buffet",
+    "categoryLabel": "Électroménager et coiffeuses",
+    "image": "assets/images/four-electrique-marron.jpeg",
+    "price": 100,
+    "description": "Four électrique avec deux plaques chauffantes.",
+    "material": "À confirmer",
+    "finish": "Marron",
+    "dimensions": "À confirmer",
+    "badge": "Four électrique",
+    "featured": 15,
+    "options": [
+      "Four électrique — 100 $"
+    ]
+  },
+  {
+    "id": "four-electrique-blanc",
+    "name": "Four électrique — Blanc",
+    "category": "buffet",
+    "categoryLabel": "Électroménager et coiffeuses",
+    "image": "assets/images/four-electrique-blanc.jpeg",
+    "price": 100,
+    "description": "Four électrique avec deux plaques chauffantes.",
+    "material": "À confirmer",
+    "finish": "Blanc",
+    "dimensions": "À confirmer",
+    "badge": "Four électrique",
+    "featured": 16,
+    "options": [
+      "Four électrique — 100 $"
+    ]
+  },
+  {
+    "id": "coiffeuse-petit-modele",
+    "name": "Petite coiffeuse",
+    "category": "buffet",
+    "categoryLabel": "Électroménager et coiffeuses",
+    "image": "assets/images/coiffeuse-petit-modele.jpeg",
+    "price": 180,
+    "description": "Petite coiffeuse en bois avec miroir et tabouret.",
+    "material": "Bois",
+    "finish": "Bois brun",
+    "dimensions": "À confirmer",
+    "badge": "Petite coiffeuse",
+    "featured": 17,
+    "options": [
+      "Petite coiffeuse — 180 $"
+    ]
+  },
+  {
+    "id": "coiffeuse-grand-modele",
+    "name": "Grande coiffeuse",
+    "category": "buffet",
+    "categoryLabel": "Électroménager et coiffeuses",
+    "image": "assets/images/coiffeuse-grand-modele.jpeg",
+    "price": 220,
+    "description": "Grande coiffeuse en bois avec miroir et rangements.",
+    "material": "Bois",
+    "finish": "Bois brun",
+    "dimensions": "À confirmer",
+    "badge": "Grande coiffeuse",
+    "featured": 18,
+    "options": [
+      "Grande coiffeuse — 220 $"
+    ]
+  },
+  {
+    "id": "lit-double-gris-01",
+    "name": "Lit double moderne avec tête de lit grise",
+    "category": "beds",
+    "categoryLabel": "Lits",
+    "image": "assets/images/lit-double-tete-grise.jpeg",
+    "price": 650,
+    "description": "Lit double moderne avec tête de lit grise. Choisissez la dimension : 190 × 150 cm ou 190 × 180 cm.",
+    "material": "Structure et revêtement à confirmer",
+    "finish": "Gris",
+    "dimensions": "190 × 150 cm ou 190 × 180 cm",
+    "badge": "Style contemporain",
+    "featured": 7,
+    "options": [
+      "190 × 150 cm — 650 $",
+      "190 × 180 cm — 700 $"
+    ]
+  },
+  {
+    "id": "lit-coffre-01",
+    "name": "Lit coffre avec rangement",
+    "category": "beds",
+    "categoryLabel": "Lits",
+    "image": "assets/images/lit-coffre-ouverture-client.jpeg",
+    "price": 650,
+    "description": "Lit coffre avec rangement. Choisissez la dimension : 190 × 150 cm ou 190 × 180 cm.",
+    "material": "Structure à confirmer",
+    "finish": "Gris",
+    "dimensions": "190 × 150 cm ou 190 × 180 cm",
+    "badge": "Rangement intégré",
+    "featured": 8,
+    "options": [
+      "190 × 150 cm — 650 $",
+      "190 × 180 cm — 700 $"
+    ]
+  },
+  {
+    "id": "lit-coffre-02",
+    "name": "Lit avec tiroirs",
+    "category": "beds",
+    "categoryLabel": "Lits",
+    "image": "assets/images/lit-coffre-tiroirs-client.jpeg",
+    "price": 650,
+    "description": "Lit avec tiroirs. Choisissez la dimension : 190 × 150 cm ou 190 × 180 cm.",
+    "material": "Structure à confirmer",
+    "finish": "Gris",
+    "dimensions": "190 × 150 cm ou 190 × 180 cm",
+    "badge": "Pratique",
+    "featured": 9,
+    "options": [
+      "190 × 150 cm — 650 $",
+      "190 × 180 cm — 700 $"
+    ]
+  },
+  {
+    "id": "table-01",
+    "name": "Ensemble repas marbré — Modèle brun",
+    "category": "dining",
+    "categoryLabel": "Tables & chaises",
+    "image": "assets/images/ensemble-repas-brun-01.jpeg",
+    "price": 600,
+    "description": "Ensemble de salle à manger avec plateau effet marbre et chaises rembourrées brun et beige. Choisissez la configuration 4+1 ou 6+1.",
+    "material": "Plateau effet marbre, chaises rembourrées",
+    "finish": "Brun, beige et détails dorés",
+    "dimensions": "Configuration 4+1 ou 6+1",
+    "badge": "Ensemble repas",
+    "featured": 10,
+    "options": [
+      "4+1 places — 600 $",
+      "6+1 places — 750 $"
+    ]
+  },
+  {
+    "id": "table-02",
+    "name": "Ensemble repas marbré — Deuxième vue",
+    "category": "dining",
+    "categoryLabel": "Tables & chaises",
+    "image": "assets/images/ensemble-repas-brun-02.jpeg",
+    "price": 600,
+    "description": "Deuxième vue du modèle de salle à manger brun et beige avec plateau effet marbre. Choisissez la configuration 4+1 ou 6+1.",
+    "material": "Plateau effet marbre, chaises rembourrées",
+    "finish": "Brun et beige",
+    "dimensions": "Configuration 4+1 ou 6+1",
+    "badge": "Ensemble repas",
+    "featured": 11,
+    "options": [
+      "4+1 places — 600 $",
+      "6+1 places — 750 $"
+    ]
+  },
+  {
+    "id": "table-03",
+    "name": "Ensemble repas marbré — Modèle doré",
+    "category": "dining",
+    "categoryLabel": "Tables & chaises",
+    "image": "assets/images/ensemble-repas-dore.jpeg",
+    "price": 600,
+    "description": "Ensemble de salle à manger avec plateau effet marbre, structure et détails dorés, chaises assorties. Choisissez la configuration 4+1 ou 6+1.",
+    "material": "Plateau effet marbre, structure dorée",
+    "finish": "Blanc et doré",
+    "dimensions": "Configuration 4+1 ou 6+1",
+    "badge": "Finition dorée",
+    "featured": 12,
+    "options": [
+      "4+1 places — 600 $",
+      "6+1 places — 750 $"
+    ]
+  },
+  {
+    "id": "table-04",
+    "name": "Ensemble repas marbré — Modèle noir",
+    "category": "dining",
+    "categoryLabel": "Tables & chaises",
+    "image": "assets/images/ensemble-repas-noir.jpeg",
+    "price": 600,
+    "description": "Ensemble de salle à manger contemporain avec plateau effet marbre et chaises noires avec détails dorés. Choisissez la configuration 4+1 ou 6+1.",
+    "material": "Plateau effet marbre, chaises rembourrées",
+    "finish": "Noir et doré",
+    "dimensions": "Configuration 4+1 ou 6+1",
+    "badge": "Modèle contemporain",
+    "featured": 13,
+    "options": [
+      "4+1 places — 600 $",
+      "6+1 places — 750 $"
+    ]
+  },
+  {
+    "id": "table-salon-01",
+    "name": "Table de salle à manger — Brun",
+    "category": "buffet",
+    "categoryLabel": "Tables de salle à manger",
+    "image": "assets/images/table-salon-01.jpeg",
+    "price": 550,
+    "description": "Table de salle à manger avec six chaises, modèle brun.",
+    "material": "Plateau à confirmer",
+    "finish": "Brun",
+    "dimensions": "1,50 m × 90 cm",
+    "badge": "Table de salle à manger",
+    "featured": 30,
+    "options": [
+      "Table de salle à manger — 550 $ · 1,50 m × 90 cm"
+    ]
+  },
+  {
+    "id": "table-salon-02",
+    "name": "Table de salle à manger — Gris",
+    "category": "buffet",
+    "categoryLabel": "Tables de salle à manger",
+    "image": "assets/images/table-salon-02.jpeg",
+    "price": 550,
+    "description": "Table de salle à manger avec six chaises, modèle gris.",
+    "material": "Plateau à confirmer",
+    "finish": "Gris",
+    "dimensions": "1,50 m × 90 cm",
+    "badge": "Table de salle à manger",
+    "featured": 31,
+    "options": [
+      "Table de salle à manger — 550 $ · 1,50 m × 90 cm"
+    ]
+  },
+  {
+    "id": "table-salon-03",
+    "name": "Table de salle à manger — Noir",
+    "category": "buffet",
+    "categoryLabel": "Tables de salle à manger",
+    "image": "assets/images/table-salon-03.jpeg",
+    "price": 550,
+    "description": "Table de salle à manger avec six chaises, modèle noir.",
+    "material": "Plateau à confirmer",
+    "finish": "Noir",
+    "dimensions": "1,50 m × 90 cm",
+    "badge": "Table de salle à manger",
+    "featured": 32,
+    "options": [
+      "Table de salle à manger — 550 $ · 1,50 m × 90 cm"
+    ]
+  },
+  {
+    "id": "abat-jour-01",
+    "name": "Abat-jour — Modèle sculpté blanc",
+    "category": "buffet",
+    "categoryLabel": "Abat-jour",
+    "image": "assets/images/abat-jour-01.jpeg",
+    "price": 35,
+    "description": "Lampe de table avec abat-jour clair et pied décoratif sculpté.",
+    "material": "À confirmer",
+    "finish": "Blanc",
+    "dimensions": "À confirmer",
+    "badge": "Abat-jour",
+    "featured": 33,
+    "options": [
+      "Abat-jour — 35 $"
+    ]
+  },
+  {
+    "id": "abat-jour-02",
+    "name": "Abat-jour — Modèle bleu",
+    "category": "buffet",
+    "categoryLabel": "Abat-jour",
+    "image": "assets/images/abat-jour-02.jpeg",
+    "price": 35,
+    "description": "Lampe de table avec abat-jour clair et pied décoratif bleu.",
+    "material": "À confirmer",
+    "finish": "Bleu",
+    "dimensions": "Hauteur 33,5 cm",
+    "badge": "Abat-jour",
+    "featured": 34,
+    "options": [
+      "Abat-jour — 35 $"
+    ]
+  },
+  {
+    "id": "abat-jour-03",
+    "name": "Abat-jour — Modèle marbré",
+    "category": "buffet",
+    "categoryLabel": "Abat-jour",
+    "image": "assets/images/abat-jour-03.jpeg",
+    "price": 35,
+    "description": "Lampe de table avec abat-jour blanc et pied effet marbre.",
+    "material": "À confirmer",
+    "finish": "Effet marbre",
+    "dimensions": "Hauteur 41,5 cm",
+    "badge": "Abat-jour",
+    "featured": 35,
+    "options": [
+      "Abat-jour — 35 $"
+    ]
+  },
+  {
+    "id": "vitrine-01",
+    "name": "Vitrine — Modèle brun",
+    "category": "storage",
+    "categoryLabel": "Vitrines",
+    "image": "assets/images/vitrine-brune.jpeg",
+    "price": 350,
+    "description": "Vitrine en verre avec structure brun foncé.",
+    "material": "Verre et bois",
+    "finish": "Brun",
+    "dimensions": "Vitrine",
+    "badge": "Vitrine",
+    "featured": 1,
+    "options": [
+      "Vitrine — 350 $"
+    ]
+  },
+  {
+    "id": "vitrine-02",
+    "name": "Vitrine — Modèle blanc",
+    "category": "storage",
+    "categoryLabel": "Vitrines",
+    "image": "assets/images/vitrine-blanche.jpeg",
+    "price": 350,
+    "description": "Vitrine en verre avec structure blanche.",
+    "material": "Verre et structure blanche",
+    "finish": "Blanc",
+    "dimensions": "Vitrine",
+    "badge": "Vitrine",
+    "featured": 2,
+    "options": [
+      "Vitrine — 350 $"
+    ]
+  },
+  {
+    "id": "vitrine-03",
+    "name": "Vitrine — Modèle blanc et doré",
+    "category": "storage",
+    "categoryLabel": "Vitrines",
+    "image": "assets/images/vitrine-blanc-dore.jpeg",
+    "price": 350,
+    "description": "Vitrine en verre avec finition blanche et détails dorés.",
+    "material": "Verre et structure blanche",
+    "finish": "Blanc et doré",
+    "dimensions": "Vitrine",
+    "badge": "Vitrine",
+    "featured": 3,
+    "options": [
+      "Vitrine — 350 $"
+    ]
+  },
+  {
+    "id": "vitrine-04",
+    "name": "Vitrine — Modèle blanc et noir",
+    "category": "storage",
+    "categoryLabel": "Vitrines",
+    "image": "assets/images/vitrine-blanc-noir.jpeg",
+    "price": 350,
+    "description": "Vitrine en verre avec structure blanche et détails foncés.",
+    "material": "Verre et structure blanche",
+    "finish": "Blanc et noir",
+    "dimensions": "Vitrine",
+    "badge": "Vitrine",
+    "featured": 4,
+    "options": [
+      "Vitrine — 350 $"
+    ]
+  },
+  {
+    "id": "garde-robe-01",
+    "name": "Garde-robe — Modèle intérieur",
+    "category": "storage",
+    "categoryLabel": "Garde-robes",
+    "image": "assets/images/garde-robe-interieur.jpeg",
+    "price": 270,
+    "description": "Garde-robe ouvert avec penderies, étagères et tiroirs pour présenter les espaces de rangement.",
+    "material": "À confirmer",
+    "finish": "Blanc",
+    "dimensions": "2 ou 3 portes",
+    "badge": "Garde-robe",
+    "featured": 5,
+    "options": [
+      "2 portes — 270 $",
+      "3 portes — 300 $"
+    ]
+  },
+  {
+    "id": "garde-robe-02",
+    "name": "Garde-robe — Marbré gris",
+    "category": "storage",
+    "categoryLabel": "Garde-robes",
+    "image": "assets/images/garde-robe-marbre.jpeg",
+    "price": 270,
+    "description": "Garde-robe avec finition effet marbre gris et miroir.",
+    "material": "À confirmer",
+    "finish": "Blanc et gris",
+    "dimensions": "2 ou 3 portes",
+    "badge": "Garde-robe",
+    "featured": 6,
+    "options": [
+      "2 portes — 270 $",
+      "3 portes — 300 $"
+    ]
+  },
+  {
+    "id": "garde-robe-03",
+    "name": "Garde-robe — Géométrique",
+    "category": "storage",
+    "categoryLabel": "Garde-robes",
+    "image": "assets/images/garde-robe-geometrique.jpeg",
+    "price": 270,
+    "description": "Garde-robe avec motifs géométriques et miroir.",
+    "material": "À confirmer",
+    "finish": "Blanc, gris et orange",
+    "dimensions": "2 ou 3 portes",
+    "badge": "Garde-robe",
+    "featured": 7,
+    "options": [
+      "2 portes — 270 $",
+      "3 portes — 300 $"
+    ]
+  },
+  {
+    "id": "garde-robe-04",
+    "name": "Garde-robe — Motifs feuilles",
+    "category": "storage",
+    "categoryLabel": "Garde-robes",
+    "image": "assets/images/garde-robe-feuilles.jpeg",
+    "price": 270,
+    "description": "Garde-robe décoré de motifs feuilles et miroir.",
+    "material": "À confirmer",
+    "finish": "Blanc et motifs colorés",
+    "dimensions": "2 ou 3 portes",
+    "badge": "Garde-robe",
+    "featured": 8,
+    "options": [
+      "2 portes — 270 $",
+      "3 portes — 300 $"
+    ]
+  },
+  {
+    "id": "tv-ensemble-01",
+    "name": "Ensemble meuble TV et table basse — Beige",
+    "category": "tv",
+    "categoryLabel": "Meubles TV",
+    "image": "assets/images/ensemble-tv-beige.jpeg",
+    "price": 450,
+    "description": "Ensemble beige et doré comprenant un meuble TV et une table basse assortie.",
+    "material": "Bois et finition à confirmer",
+    "finish": "Beige et doré",
+    "dimensions": "Ensemble complet ou éléments séparés",
+    "badge": "Ensemble TV",
+    "featured": 30,
+    "options": [
+      "Meuble TV seul — 450 $",
+      "Table basse seule — 450 $",
+      "Ensemble complet meuble TV + table basse — 850 $"
+    ]
+  },
+  {
+    "id": "tv-ensemble-02",
+    "name": "Ensemble meuble TV et table basse — Noir et blanc",
+    "category": "tv",
+    "categoryLabel": "Meubles TV",
+    "image": "assets/images/ensemble-tv-noir-01.jpeg",
+    "price": 450,
+    "description": "Ensemble contemporain noir et blanc avec meuble TV et table basse assortie.",
+    "material": "Bois et finition à confirmer",
+    "finish": "Noir et blanc",
+    "dimensions": "Ensemble complet ou éléments séparés",
+    "badge": "Ensemble TV",
+    "featured": 31,
+    "options": [
+      "Meuble TV seul — 450 $",
+      "Table basse seule — 450 $",
+      "Ensemble complet meuble TV + table basse — 850 $"
+    ]
+  },
+  {
+    "id": "tv-ensemble-03",
+    "name": "Ensemble meuble TV et table basse — Modèle moderne",
+    "category": "tv",
+    "categoryLabel": "Meubles TV",
+    "image": "assets/images/ensemble-tv-noir-02.jpeg",
+    "price": 450,
+    "description": "Modèle moderne avec meuble TV et table basse assortie.",
+    "material": "Bois et finition à confirmer",
+    "finish": "Noir et blanc",
+    "dimensions": "Ensemble complet ou éléments séparés",
+    "badge": "Ensemble TV",
+    "featured": 32,
+    "options": [
+      "Meuble TV seul — 450 $",
+      "Table basse seule — 450 $",
+      "Ensemble complet meuble TV + table basse — 850 $"
+    ]
+  },
+  {
+    "id": "tv-ensemble-04",
+    "name": "Ensemble meuble TV mural et table basse",
+    "category": "tv",
+    "categoryLabel": "Meubles TV",
+    "image": "assets/images/ensemble-tv-mural.jpeg",
+    "price": 450,
+    "description": "Modèle mural avec meuble TV et table basse assortie.",
+    "material": "Bois et finition à confirmer",
+    "finish": "Blanc et brun",
+    "dimensions": "Ensemble complet ou éléments séparés",
+    "badge": "Ensemble TV",
+    "featured": 33,
+    "options": [
+      "Meuble TV seul — 450 $",
+      "Table basse seule — 450 $",
+      "Ensemble complet meuble TV + table basse — 850 $"
+    ]
+  }
+]
