@@ -2,6 +2,7 @@
  const $=s=>document.querySelector(s),params=new URLSearchParams(location.search),id=params.get('id');
  const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
  const money=n=>new Intl.NumberFormat('fr-FR',{maximumFractionDigits:0}).format(n)+' $';
+ const API_BASE='https://meuble-la-grace-backend.onrender.com';
  const data=await fetch('js/products-data.json').then(r=>r.json()),p=data.find(x=>x.id===id);
  if(!p){$('#productPageContent').innerHTML='<h1>Article introuvable</h1><a href="index.html">Retour à la boutique</a>';return}
  document.title=p.name+' | MEUBLE LA GRÂCE';$('#crumbName').textContent=p.name;
@@ -22,7 +23,7 @@
  // Formulaire obligatoire avant l'envoi de toute commande WhatsApp depuis une fiche produit.
  const orderModal=document.createElement('div');
  orderModal.id='customerOrderModal';orderModal.className='customer-order-modal';orderModal.hidden=true;
- orderModal.innerHTML=`<div class="customer-order-panel" role="dialog" aria-modal="true" aria-labelledby="customerOrderTitle"><button type="button" class="customer-order-close" aria-label="Fermer">×</button><p class="eyebrow">MEUBLE LA GRÂCE · COMMANDE</p><h2 id="customerOrderTitle">Vos coordonnées de livraison</h2><p class="customer-order-intro">Remplissez vos informations pour envoyer votre commande sur WhatsApp.</p><form id="customerOrderForm"><div class="customer-order-grid"><label>Nom<input name="nom" autocomplete="family-name" required placeholder="Votre nom"></label><label>Post-nom<input name="postnom" required placeholder="Votre post-nom"></label><label class="wide">Numéro de téléphone<input name="telephone" type="tel" inputmode="tel" autocomplete="tel" required placeholder="Ex. 099 000 00 00"></label><label>Commune<input name="commune" required placeholder="Votre commune"></label><label>Quartier<input name="quartier" required placeholder="Votre quartier"></label><label>Avenue<input name="avenue" required placeholder="Nom de l’avenue"></label><label>Numéro de l’avenue / parcelle<input name="numero" required placeholder="N° de parcelle ou maison"></label></div><div class="customer-order-product" id="customerOrderProduct"></div><button type="submit" class="customer-order-submit">Valider et continuer sur WhatsApp</button><p class="customer-order-privacy">Vos coordonnées seront ajoutées au message WhatsApp pour organiser la livraison.</p></form></div>`;
+ orderModal.innerHTML=`<div class="customer-order-panel" role="dialog" aria-modal="true" aria-labelledby="customerOrderTitle"><button type="button" class="customer-order-close" aria-label="Fermer">×</button><p class="eyebrow">MEUBLE LA GRÂCE · COMMANDE</p><h2 id="customerOrderTitle">Vos coordonnées de livraison</h2><p class="customer-order-intro">Remplissez vos informations. Votre commande sera d’abord enregistrée, puis vous continuerez sur WhatsApp.</p><form id="customerOrderForm"><div class="customer-order-grid"><label>Nom<input name="nom" autocomplete="family-name" required placeholder="Votre nom"></label><label>Post-nom<input name="postnom" required placeholder="Votre post-nom"></label><label class="wide">Numéro de téléphone<input name="telephone" type="tel" inputmode="tel" autocomplete="tel" required placeholder="Ex. 099 000 00 00"></label><label>Commune<input name="commune" required placeholder="Votre commune"></label><label>Quartier<input name="quartier" required placeholder="Votre quartier"></label><label>Avenue<input name="avenue" required placeholder="Nom de l’avenue"></label><label>Numéro de l’avenue / parcelle<input name="numero" required placeholder="N° de parcelle ou maison"></label></div><div class="customer-order-product" id="customerOrderProduct"></div><p id="customerOrderStatus" role="status" aria-live="polite" hidden style="margin:12px 0;padding:10px 12px;border-radius:8px;font-size:14px"></p><button type="submit" class="customer-order-submit">Valider et continuer sur WhatsApp</button><p class="customer-order-privacy">La commande est enregistrée avant l’ouverture de WhatsApp. Le paiement se fait à la livraison, après confirmation de disponibilité.</p></form></div>`;
  document.body.append(orderModal);
  const orderForm=$('#customerOrderForm');
  function currentChoice(){if(thicknessProduct||bed)return selectedOption||'Choix à confirmer';return $('#normalOption')?.value||'Option à confirmer'}
@@ -32,7 +33,68 @@
  orderModal.querySelector('.customer-order-close').addEventListener('click',closeCustomerForm);
  orderModal.addEventListener('click',e=>{if(e.target===orderModal)closeCustomerForm()});
  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!orderModal.hidden)closeCustomerForm()});
- orderForm.addEventListener('submit',e=>{e.preventDefault();if(!orderForm.reportValidity())return;const d=Object.fromEntries(new FormData(orderForm).entries());const message=[`COMMANDE — MEUBLE LA GRÂCE`,`Nom : ${d.nom}`,`Post-nom : ${d.postnom}`,`Téléphone : ${d.telephone}`,`Adresse de livraison :`,`Commune : ${d.commune}`,`Quartier : ${d.quartier}`,`Avenue : ${d.avenue}`,`Numéro de l’avenue / parcelle : ${d.numero}`,``,`Produit : ${p.name}`,`Dimension / option : ${currentChoice()}`,``,`Merci de confirmer ma commande et les modalités de livraison.`].join('\n');window.open('https://wa.me/243995702833?text='+encodeURIComponent(message),'_blank','noopener,noreferrer');closeCustomerForm();});
+ orderForm.addEventListener('submit',async e=>{
+  e.preventDefault();
+  if(!orderForm.reportValidity())return;
+  const submitButton=orderForm.querySelector('[type="submit"]');
+  const status=$('#customerOrderStatus');
+  const d=Object.fromEntries(new FormData(orderForm).entries());
+  const optionLabel=currentChoice();
+  if(!optionLabel||optionLabel==='Choix à confirmer'||optionLabel==='Option à confirmer'){
+   status.hidden=false;status.textContent='Veuillez sélectionner une dimension ou une option tarifée avant de commander.';
+   status.style.background='#fff1f0';status.style.color='#9b1c1c';return;
+  }
+  const adresse=[`Commune : ${d.commune}`,`Quartier : ${d.quartier}`,`Avenue : ${d.avenue}`,`Numéro de l’avenue / parcelle : ${d.numero}`].join(', ');
+  const payload={
+   nom:`${d.nom} ${d.postnom}`.trim(),
+   telephone:String(d.telephone).trim(),
+   adresse,
+   articles:[{code_produit:p.id,option_label:optionLabel,quantite:1}]
+  };
+  const originalButtonText=submitButton.textContent;
+  submitButton.disabled=true;submitButton.textContent='Enregistrement de votre commande…';
+  status.hidden=false;status.textContent='Enregistrement sécurisé de la commande dans notre système…';
+  status.style.background='#f1f5f9';status.style.color='#334155';
+  try{
+   const response=await fetch(`${API_BASE}/api/commandes`,{
+    method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)
+   });
+   const result=await response.json().catch(()=>({}));
+   if(!response.ok||result.status!=='OK'||!result.commande||!result.commande.id){
+    throw new Error(result.message||`Erreur du serveur (${response.status}).`);
+   }
+   const orderId=result.commande.id;
+   const message=[
+    'COMMANDE — MEUBLE LA GRÂCE',
+    `Référence : CMD-${orderId}`,
+    'Statut : En attente de confirmation de disponibilité',
+    `Nom : ${d.nom}`,
+    `Post-nom : ${d.postnom}`,
+    `Téléphone : ${d.telephone}`,
+    'Adresse de livraison :',
+    `Commune : ${d.commune}`,
+    `Quartier : ${d.quartier}`,
+    `Avenue : ${d.avenue}`,
+    `Numéro de l’avenue / parcelle : ${d.numero}`,
+    '',
+    `Produit : ${p.name}`,
+    `Dimension / option : ${optionLabel}`,
+    'Paiement : à la livraison, après confirmation de disponibilité.',
+    '',
+    'Merci de confirmer la disponibilité et les modalités de livraison.'
+   ].join('\n');
+   status.textContent=`Commande CMD-${orderId} enregistrée dans Neon. Ouverture de WhatsApp…`;
+   status.style.background='#ecfdf3';status.style.color='#166534';
+   const whatsappUrl='https://wa.me/243995702833?text='+encodeURIComponent(message);
+   closeCustomerForm();
+   window.location.assign(whatsappUrl);
+  }catch(error){
+   status.hidden=false;
+   status.textContent=`La commande n’a pas été enregistrée : ${error.message||'connexion impossible'}. Vérifiez votre connexion puis réessayez.`;
+   status.style.background='#fff1f0';status.style.color='#9b1c1c';
+   submitButton.disabled=false;submitButton.textContent=originalButtonText;
+  }
+ });
  const related=data.filter(x=>x.id!==p.id).sort((a,b)=>{const score=x=>(x.category===p.category?4:0)+(p.category==='orthopedic'&&x.category==='beds'?3:0)+(p.category==='beds'&&x.category==='orthopedic'?3:0);return score(b)-score(a)||a.featured-b.featured}).slice(0,4);
  $('#relatedProducts').innerHTML=related.map(x=>`<a class="related-card" href="product.html?id=${encodeURIComponent(x.id)}"><img src="${esc(x.image)}" alt="${esc(x.name)}" loading="lazy"><h3>${esc(x.name)}</h3><p>${esc(x.categoryLabel)}</p><strong>${x.price?money(x.price):'Prix sur demande'}</strong><span>Voir cet article ↗</span></a>`).join('');
 })();
