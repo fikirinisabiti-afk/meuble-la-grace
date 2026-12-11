@@ -697,3 +697,65 @@ body.search-mode .search-results{display:none !important}
 .search-page-info .search-result-actions{margin-top:auto}
 .search-page-empty{padding:30px 0;color:#68645b;line-height:1.7}
 @media(max-width:760px){.search-page{width:92%;padding:30px 0 55px;min-height:calc(100vh - 150px)}.search-page-top{display:block}.search-back-button{margin-top:18px}.search-page-top h1{font-size:30px}.search-page-section-title{font-size:22px;margin-top:26px}.search-page-grid{grid-template-columns:1fr;gap:14px}.search-page-card{display:grid;grid-template-columns:118px minmax(0,1fr)}.search-page-image{height:100%;min-height:150px}.search-page-info{padding:12px;gap:7px}.search-page-info h2{font-size:17px}.search-page-info p{font-size:11px}.search-page-info .search-result-actions{gap:6px}.search-page-info .search-result-actions .button,.search-page-info .search-whatsapp{font-size:9px;padding:7px}}
+
+
+/* ACCESSIBILITE — textes plus grands et plus lisibles, sans changer le design */
+:root{
+  --muted:#55544d;
+}
+body{
+  font-size:16px;
+  line-height:1.6;
+  -webkit-font-smoothing:antialiased;
+}
+.announcement{font-size:13px;letter-spacing:.04em;height:auto;min-height:36px;padding:8px 12px}
+.brand-mark{font-size:15px}
+.brand-name{font-size:14px;letter-spacing:.06em}
+.brand-name small{font-size:11px;letter-spacing:.08em}
+.main-nav{gap:clamp(12px,1.7vw,26px)}
+.main-nav a{font-size:14px;line-height:1.45}
+.search-box input{font-size:14px;min-height:36px;width:160px}
+.search-box span{font-size:24px}
+.icon-button{font-size:26px}
+.cart-count{font-size:12px;width:21px;height:21px}
+.button{font-size:14px;letter-spacing:.02em;min-height:52px;line-height:1.35}
+.hero h1{line-height:1.12}
+.hero-description{font-size:17px;line-height:1.75;color:#4f4e47}
+.eyebrow{font-size:13px;letter-spacing:.12em}
+.hero-note{font-size:13px;letter-spacing:.03em}
+.hero-image-label span{font-size:12px;letter-spacing:.1em}
+.hero-image-label b{font-size:20px}
+.section-heading p,.intro-section p,.editorial-copy p,.contact-band p,
+.product-card p,.product-card .description,.footer-content p,
+.contact-info,.announcement-text{font-size:16px;line-height:1.7}
+.section-heading h2,.intro-section h2,.editorial-copy h2,.contact-band h2{line-height:1.2}
+.product-card h3,.product-title,.product-name{font-size:19px;line-height:1.4}
+.product-card .price,.price,.product-price{font-size:21px;font-weight:700}
+.product-card .button,.product-card button{font-size:15px;min-height:48px}
+label,.form-label,.field-label{font-size:15px}
+input,select,textarea{font-size:16px;min-height:44px}
+input::placeholder,textarea::placeholder{font-size:15px}
+small,.small,.meta,.product-meta,.card-meta{font-size:13px;line-height:1.5}
+footer,footer p,footer a{font-size:15px;line-height:1.7}
+:focus-visible{outline:3px solid #8a642f;outline-offset:3px}
+@media(max-width:760px){
+ body{font-size:16px}
+ .announcement{font-size:12px;min-height:38px}
+ .header-inner{min-height:76px}
+ .brand-name{font-size:13px}
+ .brand-name small{font-size:10px}
+ .main-nav a{font-size:16px}
+ .search-box input{font-size:16px}
+ .hero{padding-top:30px}
+ .hero-description{font-size:17px}
+ .button{font-size:15px;min-height:52px}
+ .section-heading p,.intro-section p,.editorial-copy p,.contact-band p{font-size:16px}
+}
+
+
+/* Taille minimale de lecture pour les contenus courants */
+p,li,dt,dd,figcaption,.product-description,.product-details,.feature-text,
+.testimonial-text,.contact-details,.footer-links a{
+  font-size:max(15px,1em);
+  line-height:1.65;
+}

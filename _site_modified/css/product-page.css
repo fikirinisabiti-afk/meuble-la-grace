@@ -63,3 +63,34 @@
 /* Bouton de commande WhatsApp vert sur toutes les fiches produit. */
 .product-page-actions #orderWhatsApp{background:#087b35!important;color:#fff!important;border:0!important;border-radius:10px;font-weight:700}
 .product-page-actions #orderWhatsApp:hover{background:#06672d!important}
+
+
+/* ACCESSIBILITE — fiches produits lisibles sur téléphone et pour tous les âges */
+.product-page{font-size:16px;line-height:1.65}
+.product-page-header .brand-name{font-size:14px}
+.product-page-header small{font-size:11px}
+.breadcrumbs{font-size:15px;line-height:1.6}
+.product-info-page .eyebrow{font-size:13px;letter-spacing:.1em}
+.product-info-page h1,.related-heading h2{line-height:1.2}
+.product-page-price{font-size:26px}
+.product-page-description{font-size:17px;line-height:1.75;color:#4f4b43}
+.product-page-specs p{font-size:16px;line-height:1.6}
+.product-choice-title{font-size:17px}
+.choice-button{font-size:16px;min-height:50px;line-height:1.4}
+.thickness-button{font-size:15px}
+.thickness-button small{font-size:13px}
+.selected-price{font-size:23px}
+.product-page-actions a,.product-page-actions button{font-size:16px;min-height:54px}
+.related-heading>p:last-child{font-size:16px;line-height:1.65}
+.related-card h3{font-size:19px;line-height:1.4}
+.related-card p{font-size:15px;line-height:1.6}
+.related-card strong{font-size:17px}
+.product-page-footer{font-size:15px;line-height:1.6}
+@media(max-width:760px){
+ .product-info-page h1{font-size:clamp(30px,8vw,40px)}
+ .product-page-price{font-size:27px}
+ .product-page-description{font-size:17px}
+ .product-page-specs p{font-size:16px}
+ .choice-button{font-size:16px;min-height:54px}
+ .product-page-footer{font-size:14px}
+}
