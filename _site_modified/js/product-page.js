@@ -5,6 +5,10 @@
  const API_BASE='https://meuble-la-grace-backend.onrender.com';
  const data=await fetch('js/products-data.json').then(r=>r.json()),p=data.find(x=>x.id===id);
  if(!p){$('#productPageContent').innerHTML='<h1>Article introuvable</h1><a href="index.html">Retour à la boutique</a>';return}
+  // Envoie ViewContent uniquement lorsqu’une fiche produit valide est chargée.
+  if(typeof window.fbq==='function'){
+    window.fbq('track','ViewContent',{content_ids:[p.id],content_name:p.name,content_type:'product',content_category:p.categoryLabel||p.category||'Meubles'});
+  }
  document.title=p.name+' | MEUBLE LA GRÂCE';$('#crumbName').textContent=p.name;
  const kin=p.id==='kin-orthopedique',complast=p.id==='complast-semi',spring=p.id==='kin-ressort',thicknessProduct=kin||complast||spring,bed=p.category==='beds';let selectedDim=spring?'190 × 140 cm':'190 × 90 cm',selectedOption='';
  const kinPhotos=[{cm:20,src:'assets/images/kin-mousse-20cm.webp'},{cm:22,src:'assets/images/kin-mousse-22cm.webp'},{cm:25,src:'assets/images/kin-mousse-25cm.webp'}];
