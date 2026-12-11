@@ -150,7 +150,8 @@ if (resultCount) {
 }
 function setCategory(category){activeCategory=category;$$('[data-filter]').forEach(b=>b.classList.toggle('active',b.dataset.filter===category));renderProducts()}
 function showToast(message){const el=$('#toast');el.textContent=message;el.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>el.classList.remove('show'),2400)}
-function addToCart(id,option=''){const p=PRODUCTS.find(x=>x.id===id);if(!p)return;const found=cart.find(x=>x.id===id&&x.option===option);if(found)found.quantity=Math.min(found.quantity+1,50);else cart.push({id,quantity:1,option});saveCart();renderCart();showToast(`${p.name} ajouté à votre sélection`)}
+function trackMetaEvent(eventName, params={}){if(typeof window.fbq==='function')window.fbq('track',eventName,params)}
+function addToCart(id,option=''){const p=PRODUCTS.find(x=>x.id===id);if(!p)return;trackMetaEvent('AddToCart',{content_ids:[p.id],content_name:p.name,content_type:'product'});const found=cart.find(x=>x.id===id&&x.option===option);if(found)found.quantity=Math.min(found.quantity+1,50);else cart.push({id,quantity:1,option});saveCart();renderCart();showToast(`${p.name} ajouté à votre sélection`)}
 function updateQuantity(id,option,delta){const line=cart.find(x=>x.id===id&&x.option===option);if(!line)return;line.quantity=Math.max(0,Math.min(50,line.quantity+delta));if(!line.quantity)cart=cart.filter(x=>x!==line);saveCart();renderCart()}
 function removeLine(id,option){cart=cart.filter(x=>!(x.id===id&&x.option===option));saveCart();renderCart();showToast('Article retiré du panier')}
 function renderCart(){
@@ -275,7 +276,7 @@ function startHeroCarousel(){
 }
 
 function openCart(){openDialog($('#cartDrawer'))}
-function prepareOrder(){if(!cart.length)return;$('#orderModal').hidden=false;$('#orderModal').setAttribute('aria-hidden','false');$('#cartDrawer').classList.remove('open');requestAnimationFrame(()=>$('#orderModal input')?.focus())}
+function prepareOrder(){if(!cart.length)return;trackMetaEvent('InitiateCheckout',{content_ids:cart.map(line=>line.id),content_type:'product',num_items:cart.reduce((n,line)=>n+line.quantity,0)});$('#orderModal').hidden=false;$('#orderModal').setAttribute('aria-hidden','false');$('#cartDrawer').classList.remove('open');requestAnimationFrame(()=>$('#orderModal input')?.focus())}
 function orderSummary(data){const lines=cart.map(line=>{const p=PRODUCTS.find(x=>x.id===line.id);const unitPrice=lineUnitPrice(line);const linePrice=unitPrice===null?'prix à confirmer':money(unitPrice*line.quantity);return `- ${p.name} | ${line.option||p.dimensions} | Qté : ${line.quantity} | ${linePrice}`});const total=cart.reduce((sum,line)=>sum+(PRODUCTS.find(p=>p.id===line.id)?.price??0)*line.quantity,0);return [`DEMANDE DE COMMANDE — MEUBLE LA GRÂCE`,`Nom : ${data.name}`,`Téléphone : ${data.phone}`,`Commune / quartier : ${data.area||'Non précisé'}`,``,`ARTICLES :`,...lines,``,`Sous-total des articles tarifés : ${total?money(total):'À confirmer'}`,`Note : ${data.note||'Aucune'}`,`Merci de confirmer les prix, stocks et modalités de livraison.`].join('\n')}
 async function handleOrder(event){
  event.preventDefault();
@@ -305,6 +306,8 @@ async function handleOrder(event){
 }
 
 // Événements délégués : les cartes sont recréées après chaque filtre.
+document.addEventListener('click',event=>{const link=event.target.closest('a[href*="wa.me/"]');if(link)trackMetaEvent('Contact',{content_name:'Contact WhatsApp MEUBLE LA GRÂCE',content_category:'WhatsApp'});});
+
 
 document.addEventListener('keydown',event=>{if((event.key==='Enter'||event.key===' ')&&event.target.matches('img[data-details]')){event.preventDefault();showProduct(event.target.dataset.details)}});
 document.addEventListener('click',event=>{
