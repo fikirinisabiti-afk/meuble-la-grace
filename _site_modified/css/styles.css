@@ -835,9 +835,13 @@ p,li,dt,dd,figcaption,.product-description,.product-details,.feature-text,
   color: #292a23 !important;
   border: 1px solid #d8d3c8 !important;
   min-width: 0;
-  padding: 8px 12px;
+  min-height: 0;
+  padding: 6px 9px;
+  font-size: 10px;
+  line-height: 1.15;
   font-weight: 700;
-  box-shadow: 0 2px 8px rgba(0,0,0,.12);
+  border-radius: 4px;
+  box-shadow: 0 2px 6px rgba(0,0,0,.12);
 }
 .product-card .quick-view:hover,
 .product-card .quick-view:focus {
