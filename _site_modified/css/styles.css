@@ -759,3 +759,70 @@ p,li,dt,dd,figcaption,.product-description,.product-details,.feature-text,
   font-size:max(15px,1em);
   line-height:1.65;
 }
+
+
+/* Ajustement des boutons sur les photos : laisser le meuble visible. */
+#productGrid .product-image,
+.product-card .product-image img,
+.salon-gallery-item img,
+.search-page-image img {
+  cursor: pointer;
+}
+.product-card .quick-view {
+  left: auto;
+  right: 12px;
+  bottom: 12px;
+  width: auto;
+  min-width: 112px;
+  padding: 9px 14px;
+  border: 0;
+  border-radius: 5px;
+  background: #16834a;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: .01em;
+  line-height: 1.2;
+  opacity: 1;
+  transform: none;
+  box-shadow: 0 2px 8px rgba(0,0,0,.16);
+}
+.product-card .quick-view:hover,
+.product-card .quick-view:focus {
+  background: #116b3b;
+  color: #fff;
+  opacity: 1;
+  transform: translateY(-1px);
+}
+#productGrid .add-button,
+.product-card .add-button {
+  border: 1px solid #16834a;
+  border-radius: 5px;
+  background: #16834a;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: .01em;
+  padding: 11px 14px;
+}
+#productGrid .add-button:hover,
+.product-card .add-button:hover {
+  border-color: #116b3b;
+  background: #116b3b;
+  color: #fff;
+}
+.product-card .product-image img:focus-visible,
+.salon-gallery-item img:focus-visible,
+.search-page-image:focus-visible {
+  outline: 3px solid #16834a;
+  outline-offset: -3px;
+}
+@media (max-width: 700px) {
+  .product-card .quick-view {
+    right: 8px;
+    bottom: 8px;
+    min-width: 0;
+    padding: 8px 11px;
+    font-size: 11px;
+  }
+}
