@@ -74,20 +74,12 @@ function saveCart(){try{localStorage.setItem('mlg-cart',JSON.stringify(cart))}ca
 function priceLabel(product){return product.price===null?'Sur demande':`Dès ${money(product.price)}`}
 function lineUnitPrice(line){const product=PRODUCTS.find(p=>p.id===line.id);if(!product)return null;const variantMatches=[...line.option.matchAll(/(\d+)\s*\$/g)];return variantMatches.length?Number(variantMatches[variantMatches.length-1][1]):product.price}
 const CATEGORY_ORDER = [
- {id:'primary',categories:['orthopedic','spring','semi','beds'],title:'Notre collection',intro:'Matelas KIN MOUSSE, matelas à ressorts, Complast et lits métalliques. Cliquez sur un produit pour choisir sa dimension et son prix.'},
- {id:'sofas',categories:['sofas','buffet'],title:'Nos salons et tables buffet',intro:'Découvrez nos salons complets et nos tables buffet.'},
- {id:'dining',categories:['dining'],title:'Tables et chaises',intro:'Quatre modèles de salle à manger. Configuration 4+1 à 600 $ ou 6+1 à 750 $. Choisissez votre modèle et le nombre de places.'},
- {id:'storage',categories:['storage'],title:'Vitrines et garde-robes',intro:'Découvrez nos quatre vitrines à 350 $ chacune et nos garde-robes : 2 portes à 270 $ ou 3 portes à 300 $.'}
+ {id:'primary',categories:['orthopedic','spring','semi','beds'],title:'Matelas et lits métalliques',intro:'Découvrez nos matelas KIN MOUSSE, à ressorts et Complast, ainsi que nos lits métalliques. Cliquez sur un produit pour choisir ses dimensions et ses options.'}
 ];
-function productCard(p){return `<article class="product-card"><div class="product-image"><img src="${p.image}" alt="Voir les détails de ${safeText(p.name)}" loading="lazy" decoding="async" data-details="${p.id}" role="button" tabindex="0" aria-label="Voir les informations de ${safeText(p.name)}">${p.badge?`<span class="product-badge">${safeText(p.badge)}</span>`:''}<button class="quick-view" data-details="${p.id}">Commander ↗</button></div><div class="product-info"><span class="product-category">${safeText(p.categoryLabel)}</span><div class="product-title-row"><h3 class="product-title">${safeText(p.name)}</h3><span class="product-price">${priceLabel(p)}</span></div><p class="product-meta">${safeText(p.material)} · ${safeText(p.dimensions)}</p><button class="add-button" data-details="${p.id}">Commander <span aria-hidden="true">＋</span></button><a class="product-whatsapp-link" href="${searchWhatsAppUrl(p)}" target="_blank" rel="noopener noreferrer">Renseignement WhatsApp</a></div></article>`}
+function productCard(p){return `<article class="product-card"><div class="product-image"><img src="${p.image}" alt="Voir les détails de ${safeText(p.name)}" loading="lazy" decoding="async" data-details="${p.id}" role="button" tabindex="0" aria-label="Voir les informations de ${safeText(p.name)}">${p.badge?`<span class="product-badge">${safeText(p.badge)}</span>`:''}<a class="photo-whatsapp-link" href="${searchWhatsAppUrl(p)}" target="_blank" rel="noopener noreferrer" aria-label="Contacter MEUBLE LA GRÂCE sur WhatsApp au sujet de ${safeText(p.name)}"><span aria-hidden="true">☏</span> WhatsApp</a><button class="quick-view" data-details="${p.id}">Commander ↗</button></div><div class="product-info"><span class="product-category">${safeText(p.categoryLabel)}</span><div class="product-title-row"><h3 class="product-title">${safeText(p.name)}</h3><span class="product-price">${priceLabel(p)}</span></div><p class="product-meta">${safeText(p.material)} · ${safeText(p.dimensions)}</p><div class="product-card-actions"><button class="add-button" data-details="${p.id}">Commander <span aria-hidden="true">＋</span></button><a class="product-whatsapp-link" href="${searchWhatsAppUrl(p)}" target="_blank" rel="noopener noreferrer" aria-label="Contacter MEUBLE LA GRÂCE sur WhatsApp au sujet de ${safeText(p.name)}"><span aria-hidden="true">☏</span> WhatsApp</a></div></div></article>`}
 const SEARCH_SYNONYMS = {
   matelas: ['matelas','mousse','orthopedique','ressort','complast','kin'],
-  lit: ['lit','lits','metal','bois','superpose','coffre','sommier'],
-  salon: ['salon','canape','canapé','sofa','table basse'],
-  salle: ['salle','manger','repas','chaise','chaises','dining'],
-  rangement: ['rangement','vitrine','garde robe','garde-robe','armoire','buffet'],
-  tv: ['tv','tele','télé','television','télévision','meuble tv','table basse'],
-  eclairage: ['abat jour','abat-jour','lampe','lampadaire','eclairage','éclairage']
+  lit: ['lit','lits','metal','métallique','superpose','sommier'],
 };
 function normalizeSearch(value){return String(value||'').toLocaleLowerCase('fr').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/×/g,' x ').replace(/[^a-z0-9 ]/g,' ').replace(/\s+/g,' ').trim()}
 function searchScore(product, query){
@@ -150,8 +142,7 @@ if (resultCount) {
 }
 function setCategory(category){activeCategory=category;$$('[data-filter]').forEach(b=>b.classList.toggle('active',b.dataset.filter===category));renderProducts()}
 function showToast(message){const el=$('#toast');el.textContent=message;el.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>el.classList.remove('show'),2400)}
-function trackMetaEvent(eventName, params={}){if(typeof window.fbq==='function')window.fbq('track',eventName,params)}
-function addToCart(id,option=''){const p=PRODUCTS.find(x=>x.id===id);if(!p)return;trackMetaEvent('AddToCart',{content_ids:[p.id],content_name:p.name,content_type:'product'});const found=cart.find(x=>x.id===id&&x.option===option);if(found)found.quantity=Math.min(found.quantity+1,50);else cart.push({id,quantity:1,option});saveCart();renderCart();showToast(`${p.name} ajouté à votre sélection`)}
+function addToCart(id,option=''){const p=PRODUCTS.find(x=>x.id===id);if(!p)return;const found=cart.find(x=>x.id===id&&x.option===option);if(found)found.quantity=Math.min(found.quantity+1,50);else cart.push({id,quantity:1,option});saveCart();renderCart();showToast(`${p.name} ajouté à votre sélection`)}
 function updateQuantity(id,option,delta){const line=cart.find(x=>x.id===id&&x.option===option);if(!line)return;line.quantity=Math.max(0,Math.min(50,line.quantity+delta));if(!line.quantity)cart=cart.filter(x=>x!==line);saveCart();renderCart()}
 function removeLine(id,option){cart=cart.filter(x=>!(x.id===id&&x.option===option));saveCart();renderCart();showToast('Article retiré du panier')}
 function renderCart(){
@@ -276,7 +267,7 @@ function startHeroCarousel(){
 }
 
 function openCart(){openDialog($('#cartDrawer'))}
-function prepareOrder(){if(!cart.length)return;trackMetaEvent('InitiateCheckout',{content_ids:cart.map(line=>line.id),content_type:'product',num_items:cart.reduce((n,line)=>n+line.quantity,0)});$('#orderModal').hidden=false;$('#orderModal').setAttribute('aria-hidden','false');$('#cartDrawer').classList.remove('open');requestAnimationFrame(()=>$('#orderModal input')?.focus())}
+function prepareOrder(){if(!cart.length)return;$('#orderModal').hidden=false;$('#orderModal').setAttribute('aria-hidden','false');$('#cartDrawer').classList.remove('open');requestAnimationFrame(()=>$('#orderModal input')?.focus())}
 function orderSummary(data){const lines=cart.map(line=>{const p=PRODUCTS.find(x=>x.id===line.id);const unitPrice=lineUnitPrice(line);const linePrice=unitPrice===null?'prix à confirmer':money(unitPrice*line.quantity);return `- ${p.name} | ${line.option||p.dimensions} | Qté : ${line.quantity} | ${linePrice}`});const total=cart.reduce((sum,line)=>sum+(PRODUCTS.find(p=>p.id===line.id)?.price??0)*line.quantity,0);return [`DEMANDE DE COMMANDE — MEUBLE LA GRÂCE`,`Nom : ${data.name}`,`Téléphone : ${data.phone}`,`Commune / quartier : ${data.area||'Non précisé'}`,``,`ARTICLES :`,...lines,``,`Sous-total des articles tarifés : ${total?money(total):'À confirmer'}`,`Note : ${data.note||'Aucune'}`,`Merci de confirmer les prix, stocks et modalités de livraison.`].join('\n')}
 async function handleOrder(event){
  event.preventDefault();
@@ -306,11 +297,10 @@ async function handleOrder(event){
 }
 
 // Événements délégués : les cartes sont recréées après chaque filtre.
-document.addEventListener('click',event=>{const link=event.target.closest('a[href*="wa.me/"]');if(link)trackMetaEvent('Contact',{content_name:'Contact WhatsApp MEUBLE LA GRÂCE',content_category:'WhatsApp'});});
-
 
 document.addEventListener('keydown',event=>{if((event.key==='Enter'||event.key===' ')&&event.target.matches('img[data-details]')){event.preventDefault();showProduct(event.target.dataset.details)}});
 document.addEventListener('click',event=>{
+ const photoWhatsApp=event.target.closest('a.photo-whatsapp-link');if(photoWhatsApp&&typeof window.fbq==='function'){window.fbq('track','Contact',{content_name:'Contact WhatsApp MEUBLE LA GRÂCE',content_category:'WhatsApp'});}
  const photoDetails=event.target.closest('img[data-details]');if(photoDetails){event.preventDefault();event.stopPropagation();showProduct(photoDetails.dataset.details);return}
  const filter=event.target.closest('[data-filter]');if(filter){setCategory(filter.dataset.filter);return}
  const categoryLink=event.target.closest('[data-category-link]');if(categoryLink){setCategory(categoryLink.dataset.categoryLink);$('#mainNav').classList.remove('open');$('#menuToggle').setAttribute('aria-expanded','false');return}
