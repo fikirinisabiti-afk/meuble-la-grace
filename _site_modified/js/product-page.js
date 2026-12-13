@@ -34,6 +34,18 @@
  function openCustomerForm(e){e.preventDefault();$('#customerOrderProduct').textContent=`Article : ${p.name}\nChoix : ${currentChoice()}`;orderModal.hidden=false;document.body.classList.add('order-modal-open');orderModal.querySelector('input').focus()}
  function closeCustomerForm(){orderModal.hidden=true;document.body.classList.remove('order-modal-open')}
  $('#orderWhatsApp').addEventListener('click',openCustomerForm);
+ // Meta Contact : clic explicite sur « Poser une question » dans la fiche produit.
+ document.querySelectorAll('a[href*="wa.me/"]:not(#orderWhatsApp)').forEach(link=>{
+  link.addEventListener('click',()=>{
+   if(typeof window.fbq==='function'){
+    window.fbq('track','Contact',{
+     content_name:p.name,
+     content_category:'WhatsApp',
+     contact_method:'WhatsApp'
+    });
+   }
+  });
+ });
  orderModal.querySelector('.customer-order-close').addEventListener('click',closeCustomerForm);
  orderModal.addEventListener('click',e=>{if(e.target===orderModal)closeCustomerForm()});
  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!orderModal.hidden)closeCustomerForm()});
@@ -90,6 +102,14 @@
    status.textContent=`Commande CMD-${orderId} enregistrée dans Neon. Ouverture de WhatsApp…`;
    status.style.background='#ecfdf3';status.style.color='#166534';
    const whatsappUrl='https://wa.me/243995702833?text='+encodeURIComponent(message);
+   // Meta Contact : la commande est enregistrée et le client poursuit sur WhatsApp.
+   if(typeof window.fbq==='function'){
+    window.fbq('track','Contact',{
+     content_name:p.name,
+     content_category:'Commande WhatsApp',
+     contact_method:'WhatsApp'
+    });
+   }
    closeCustomerForm();
    window.location.assign(whatsappUrl);
   }catch(error){

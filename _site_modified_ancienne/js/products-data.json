@@ -1,0 +1,135 @@
+[
+  {
+    "id": "kin-orthopedique",
+    "name": "Matelas orthopédique KIN MOUSSE",
+    "category": "orthopedic",
+    "categoryLabel": "Matelas orthopédique",
+    "image": "assets/images/matelas-kin-mousse-principal.webp",
+    "price": 200,
+    "description": "Matelas KIN MOUSSE au tissu floral gris et beige, avec bandes bleues portant le logo KIN MOUSSE. Choisissez la dimension et l’épaisseur souhaitées.",
+    "material": "Mousse",
+    "finish": "Tissu floral gris et beige",
+    "dimensions": "190 × 90 à 190 × 180 cm",
+    "badge": "KIN MOUSSE",
+    "featured": 1,
+    "options": [
+      "190 × 90 cm — 20 cm — 200 $",
+      "190 × 90 cm — 22 cm — 220 $",
+      "190 × 140 cm — 20 cm — 280 $",
+      "190 × 140 cm — 22 cm — 290 $",
+      "190 × 140 cm — 25 cm — 320 $",
+      "190 × 160 cm — 20 cm — 340 $",
+      "190 × 160 cm — 22 cm — 360 $",
+      "190 × 160 cm — 25 cm — 380 $",
+      "190 × 180 cm — 20 cm — 360 $",
+      "190 × 180 cm — 22 cm — 380 $",
+      "190 × 180 cm — 25 cm — 400 $"
+    ]
+  },
+  {
+    "id": "kin-ressort",
+    "name": "Matelas orthopédique en ressort",
+    "category": "spring",
+    "categoryLabel": "Matelas orthopédique en ressort",
+    "image": "assets/images/matelas-orthopedique-ressort.webp",
+    "price": 370,
+    "description": "Matelas orthopédique en ressort. Les deux dimensions et épaisseurs tarifées sont présentées dans les options.",
+    "material": "Ressorts",
+    "finish": "Finition matelassée bleue",
+    "dimensions": "190 × 140 ou 190 × 180 cm",
+    "badge": "En ressort",
+    "featured": 2,
+    "options": [
+      "190 × 140 cm — 25 cm — 370 $",
+      "190 × 180 cm — 25 cm — 450 $"
+    ]
+  },
+  {
+    "id": "complast-semi",
+    "name": "Matelas Complast semi-orthopédique",
+    "category": "semi",
+    "categoryLabel": "Complast semi-orthopédique",
+    "image": "assets/images/complast-20cm.webp",
+    "price": 130,
+    "description": "Matelas Complast semi-orthopédique. Sélectionnez la taille et l’épaisseur disponibles.",
+    "material": "Mousse",
+    "finish": "Housse Complast",
+    "dimensions": "190 × 90 à 190 × 180 cm",
+    "badge": "Complast",
+    "featured": 3,
+    "options": [
+      "190 × 90 cm — 20 cm — 130 $",
+      "190 × 90 cm — 22 cm — 150 $",
+      "190 × 140 cm — 20 cm — 160 $",
+      "190 × 140 cm — 22 cm — 180 $",
+      "190 × 140 cm — 25 cm — 200 $",
+      "190 × 160 cm — 20 cm — 200 $",
+      "190 × 160 cm — 22 cm — 220 $",
+      "190 × 180 cm — 20 cm — 180 $",
+      "190 × 180 cm — 22 cm — 200 $",
+      "190 × 180 cm — 25 cm — 220 $",
+      "190 × 90 cm — 25 cm — 210 $",
+      "190 × 160 cm — 25 cm — 250 $"
+    ]
+  },
+  {
+    "id": "lit-metal-01",
+    "name": "Lit métallique classique",
+    "category": "beds",
+    "categoryLabel": "Lits métalliques",
+    "image": "assets/images/lit-metalique-photo-reelle.webp",
+    "price": 160,
+    "description": "Lit métallique classique. Choisissez la dimension et indiquez si vous souhaitez le lit seul ou avec matelas.",
+    "material": "Métal",
+    "finish": "Noir et finition bois",
+    "dimensions": "190 × 90 à 190 × 180 cm",
+    "badge": "Lit métallique",
+    "featured": 4,
+    "options": [
+      "190 × 90 cm — lit seul : 160 $",
+      "190 × 90 cm — avec matelas : 250 $",
+      "190 × 140 cm — lit seul : 190 $",
+      "190 × 140 cm — avec matelas : 335 $",
+      "190 × 160 cm — lit seul : 200 $",
+      "190 × 160 cm — avec matelas : 360 $",
+      "190 × 180 cm — lit seul : 220 $",
+      "190 × 180 cm — avec matelas : 400 $"
+    ]
+  },
+  {
+    "id": "lit-superpose-01",
+    "name": "Lit superposé classique",
+    "category": "beds",
+    "categoryLabel": "Lits superposés",
+    "image": "assets/images/lit-superpose-classique-client.webp",
+    "price": 250,
+    "description": "Lit superposé classique de dimension 190 × 90 cm. Choisissez le lit seul ou avec matelas.",
+    "material": "Métal",
+    "finish": "Noir",
+    "dimensions": "190 × 90 cm",
+    "badge": "Gain de place",
+    "featured": 5,
+    "options": [
+      "190 × 90 cm — sans matelas : 250 $",
+      "190 × 90 cm — avec matelas : 380 $"
+    ]
+  },
+  {
+    "id": "lit-superpose-02",
+    "name": "Lit superposé design",
+    "category": "beds",
+    "categoryLabel": "Lits superposés",
+    "image": "assets/images/lit-superpose-design-client.webp",
+    "price": 290,
+    "description": "Lit superposé design de dimension 190 × 140 cm. Choisissez le lit seul ou avec matelas.",
+    "material": "Métal",
+    "finish": "Noir",
+    "dimensions": "190 × 140 cm",
+    "badge": "Design",
+    "featured": 6,
+    "options": [
+      "190 × 140 cm — sans matelas : 290 $",
+      "190 × 140 cm — avec matelas : 400 $"
+    ]
+  }
+]

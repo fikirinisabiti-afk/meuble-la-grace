@@ -1,0 +1,45 @@
+# Secrets et variables d’environnement (ne jamais publier)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Paramètres locaux de VS Code et IDE
+.vscode/
+.idea/
+
+# Dépendances et caches (si ajoutés plus tard)
+node_modules/
+.npm/
+.cache/
+.parcel-cache/
+
+# Journaux et fichiers temporaires
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+
+# Archives et sauvegardes locales
+*.zip
+*.rar
+*.7z
+*.bak
+
+# Bases de données locales et sauvegardes
+*.sqlite
+*.sqlite3
+*.db
+*.dump
+
+# Système d’exploitation
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Résultats de tests / couverture
+coverage/
